@@ -5,7 +5,7 @@
 
 Name:           bash-completion
 Version:        2.1
-Release:        6%{?dist}
+Release:        8%{?dist}
 Epoch:          1
 Summary:        Programmable completion for Bash
 
@@ -97,6 +97,13 @@ exit $result
 
 
 %changelog
+* Tue Feb 14 2017 Siteshwar Vashisht <svashisht@redhat.com> - 1:2.1-8
+- Enable completions for umount
+  Resolves: #1400223
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1:2.1-7
+- Mass rebuild 2013-12-27
+
 * Fri Nov 1 2013 Petr Stodulka <pstodulk@redhat.com> - 2.1-6
 - Install only available completions (#810343 - comment 15)
   without "tar" and remove the other.
